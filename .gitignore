@@ -1,0 +1,6 @@
+
+.cache/
+build/
+
+main/include/wifi_config.h
+
